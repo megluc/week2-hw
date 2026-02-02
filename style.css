@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 1rem;
+}
+
+.field {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+}
+
+input,
+textarea,
+button {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.5rem;
+}
+
+.error {
+  color: rgb(155, 124, 168);
+  min-height: 1.2em;
+}
+
+.success {
+  color: rgb(116, 188, 116);
+  font-weight: bold;
+}
+
+/* keyboard focus */
+:focus-visible {
+  outline: 2px solid blue;
+}

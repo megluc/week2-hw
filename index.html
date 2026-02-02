@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Contact Form</h1>
+  </header>
+
+  <main>
+    <form id="form" novalidate>
+      <fieldset>
+        <legend>Send a message</legend>
+
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" type="text" required minlength="2" aria-describedby="name-error">
+          <p class="error" id="name-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" required aria-describedby="email-error">
+          <p class="error" id="email-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" required minlength="10" aria-describedby="message-error"></textarea>
+          <p class="error" id="message-error"></p>
+        </div>
+
+        <button type="submit">Submit</button>
+      </fieldset>
+
+      <p id="success" role="status" class="success"></p>
+    </form>
+  </main>
+
+  <footer>
+    <p>Assignment 2 – Accessible Form</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
